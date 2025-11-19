@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": "9f184a1d-60a6-4c52-abad-ed9b7e3123a6",
+      "name": "Gerente Admin",
+      "email": "admin@paisagismo.com",
+      "password": "$2a$10$3rb3Heh.O5pn7pPwJWsz6uIvYPrR0zo9H6fguI2h2AB1FES6KaRt.",
+      "role": "manager",
+      "phone": null,
+      "address": null,
+      "created_at": "2025-11-18T19:52:55.347Z"
+    },
+    {
+      "id": "7096a17a-3da6-4a7c-b454-480c3f30b277",
+      "name": "clovemir costa soares filho",
+      "email": "clovemir078@gmail.com",
+      "password": "$2a$10$cQXT/rBwJMki67iRDfbHh.x.xD6U3JCyRriaFmSLvWpYBN/X705yG",
+      "role": "client",
+      "phone": null,
+      "address": "Avenida Paulo brasil, 1331",
+      "created_at": "2025-11-18T19:58:07.226Z"
+    },
+    {
+      "id": "de70e41b-40e0-4c0e-a351-593b1826c39b",
+      "name": "Igleydson",
+      "email": "Igleydson009@gmail.com",
+      "password": "$2a$10$rUzvOuHBsOuE6HNiAO3kuOAmkApXKtK3H3wBf0HeLm5cNGSx.F5B6",
+      "role": "provider",
+      "phone": null,
+      "address": "Avenida Paulo brasil, 1331",
+      "created_at": "2025-11-18T20:10:27.004Z"
+    },
+    {
+      "id": "857ef591-ba57-4f73-9df4-0a8538a0c858",
+      "name": "Mateus",
+      "email": "mateus23@gmail.com",
+      "password": "$2a$10$S5j0vkmbLfCWNGGDkR8YFemRM8QXRhrS6VcPXFYrZqdlh4dOy4jDy",
+      "role": "client",
+      "phone": null,
+      "address": "Avenida Paulo brasil, 1331",
+      "created_at": "2025-11-19T02:38:22.228Z"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "80dc6c24-62c1-4b56-8300-18b41af655a0",
+      "client_id": "7096a17a-3da6-4a7c-b454-480c3f30b277",
+      "description": "manutenção mensal",
+      "maintenance_period_days": "1",
+      "start_date": "2025-11-19",
+      "end_date": null,
+      "status": "active",
+      "created_at": "2025-11-18T20:11:56.171Z"
+    },
+    {
+      "id": "3f7efb24-fd21-4c28-8c6c-683c3dc32581",
+      "client_id": "857ef591-ba57-4f73-9df4-0a8538a0c858",
+      "description": "n sei testando",
+      "maintenance_period_days": "29",
+      "start_date": "2025-12-01",
+      "end_date": null,
+      "status": "active",
+      "created_at": "2025-11-19T02:39:07.263Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "e091fe15-7470-48fa-9736-8834d5990b1e",
+      "contract_id": "80dc6c24-62c1-4b56-8300-18b41af655a0",
+      "provider_id": "de70e41b-40e0-4c0e-a351-593b1826c39b",
+      "scheduled_date": "2025-11-20",
+      "status": "completed",
+      "completed_date": "2025-11-19T19:09:38.465Z",
+      "observations": null,
+      "before_photo": null,
+      "after_photo": null,
+      "created_at": "2025-11-18T20:13:20.413Z"
+    },
+    {
+      "id": "b9282093-0824-4e6c-bf19-dafc76d972a6",
+      "contract_id": "3f7efb24-fd21-4c28-8c6c-683c3dc32581",
+      "provider_id": "de70e41b-40e0-4c0e-a351-593b1826c39b",
+      "scheduled_date": "2025-12-01",
+      "status": "completed",
+      "completed_date": "2025-11-19T19:09:23.032Z",
+      "observations": null,
+      "before_photo": "/uploads/before_photo-1763578755647-717757024.png",
+      "after_photo": "/uploads/after_photo-1763578755651-222228975.png",
+      "created_at": "2025-11-19T02:39:36.485Z"
+    }
+  ],
+  "additional_materials": []
+}
